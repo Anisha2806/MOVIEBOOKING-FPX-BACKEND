@@ -1,0 +1,52 @@
+2026-08-27 16:23:36.216 [http-nio-8080-exec-1] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Fetching all movies
+2026-08-27 16:23:36.344 [http-nio-8080-exec-1] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Successfully fetched 0 movies
+2026-08-27 16:24:26.024 [http-nio-8080-exec-7] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Fetching all movies
+2026-08-27 16:24:26.044 [http-nio-8080-exec-7] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Successfully fetched 1 movies
+2026-08-27 16:24:39.832 [http-nio-8080-exec-10] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Fetching movies by status: ACTIVE
+2026-08-27 16:24:39.866 [http-nio-8080-exec-10] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Found 1 movies with status: ACTIVE
+2026-08-27 16:24:43.274 [http-nio-8080-exec-1] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Fetching movies by status: INACTIVE
+2026-08-27 16:24:43.284 [http-nio-8080-exec-1] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Found 0 movies with status: INACTIVE
+2026-08-27 16:24:54.984 [http-nio-8080-exec-3] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Found 1 movies matching title: 'Inter'
+2026-08-27 16:25:04.114 [http-nio-8080-exec-4] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Found 0 movies matching title: 'tamil'
+2026-08-27 16:25:09.465 [http-nio-8080-exec-5] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Found 0 movies matching title: 'english'
+2026-08-27 16:25:14.106 [http-nio-8080-exec-2] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Found 1 movies matching title: 'inter'
+2026-08-27 16:25:38.379 [http-nio-8080-exec-8] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Fetching movies by status: ACTIVE
+2026-08-27 16:25:38.389 [http-nio-8080-exec-8] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Found 1 movies with status: ACTIVE
+2026-08-27 16:25:44.934 [http-nio-8080-exec-7] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Fetching movies by status: INACTIVE
+2026-08-27 16:25:44.945 [http-nio-8080-exec-7] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Found 0 movies with status: INACTIVE
+2026-08-27 16:25:49.165 [http-nio-8080-exec-9] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Fetching movies by status: ACTIVE
+2026-08-27 16:25:49.175 [http-nio-8080-exec-9] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Found 1 movies with status: ACTIVE
+2026-08-27 16:25:57.223 [http-nio-8080-exec-10] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Fetching movies by status: ACTIVE
+2026-08-27 16:25:57.231 [http-nio-8080-exec-10] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Found 1 movies with status: ACTIVE
+2026-08-27 16:26:07.984 [http-nio-8080-exec-3] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Fetching movies by status: ACTIVE
+2026-08-27 16:26:07.997 [http-nio-8080-exec-3] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Found 1 movies with status: ACTIVE
+2026-08-27 16:40:38.414 [http-nio-8080-exec-4] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Fetching all movies
+2026-08-27 16:40:38.439 [http-nio-8080-exec-4] DEBUG c.e.M.m.s.impl.MovieServiceImpl - Successfully fetched 1 movies
+2026-08-27 16:57:49.895 [http-nio-8080-exec-4] TRACE c.e.M.m.s.i.MovieRequestServiceImpl - Getting currently authenticated user
+2026-08-27 16:57:49.895 [http-nio-8080-exec-4] DEBUG c.e.M.m.s.i.MovieRequestServiceImpl - Authenticated user email: anishaworkprofile@example.com
+2026-08-27 16:57:49.909 [http-nio-8080-exec-4] DEBUG c.e.M.m.s.i.MovieRequestServiceImpl - Create movie request received: CreateMovieRR[title=Vikram, description=A special agent investigates a series of murders and uncovers a dangerous drug syndicate., language=Tamil, genre=Action, durationMinutes=174, certification=U/A, releaseDate=2022-06-03T00:00, posterUrl=https://example.com/posters/vikram.jpg, trailerUrl=https://www.youtube.com/watch?v=OKBMCL-frPU]
+2026-08-27 16:57:49.917 [http-nio-8080-exec-4] DEBUG c.e.M.m.s.i.MovieRequestServiceImpl - Manager 5 is assigned to theatre 1
+2026-08-27 16:58:24.881 [http-nio-8080-exec-9] TRACE c.e.M.m.s.i.MovieRequestServiceImpl - Getting currently authenticated user
+2026-08-27 16:58:24.881 [http-nio-8080-exec-9] DEBUG c.e.M.m.s.i.MovieRequestServiceImpl - Authenticated user email: anishaworkprofile@example.com
+2026-08-27 16:58:24.909 [http-nio-8080-exec-9] DEBUG c.e.M.m.s.i.MovieRequestServiceImpl - Found 1 movie requests for manager ID: 5
+2026-08-27 16:58:31.454 [http-nio-8080-exec-10] TRACE c.e.M.m.s.i.MovieRequestServiceImpl - Entering getMyRequestsByStatus(). Status: PENDING
+2026-08-27 16:58:31.458 [http-nio-8080-exec-10] TRACE c.e.M.m.s.i.MovieRequestServiceImpl - Getting currently authenticated user
+2026-08-27 16:58:31.458 [http-nio-8080-exec-10] DEBUG c.e.M.m.s.i.MovieRequestServiceImpl - Authenticated user email: anishaworkprofile@example.com
+2026-08-27 16:58:31.482 [http-nio-8080-exec-10] DEBUG c.e.M.m.s.i.MovieRequestServiceImpl - Found 1 movie requests for manager ID: 5 with status: PENDING
+2026-08-27 16:58:31.484 [http-nio-8080-exec-10] TRACE c.e.M.m.s.i.MovieRequestServiceImpl - Exiting getMyRequestsByStatus()
+2026-08-27 17:00:29.714 [http-nio-8080-exec-8] TRACE c.e.M.m.s.i.MovieRequestServiceImpl - Entering getMyRequestsByStatus(). Status: PENDING
+2026-08-27 17:00:29.714 [http-nio-8080-exec-8] TRACE c.e.M.m.s.i.MovieRequestServiceImpl - Getting currently authenticated user
+2026-08-27 17:00:29.714 [http-nio-8080-exec-8] DEBUG c.e.M.m.s.i.MovieRequestServiceImpl - Authenticated user email: anishaworkprofile@example.com
+2026-08-27 17:00:29.730 [http-nio-8080-exec-8] DEBUG c.e.M.m.s.i.MovieRequestServiceImpl - Found 1 movie requests for manager ID: 5 with status: PENDING
+2026-08-27 17:00:29.730 [http-nio-8080-exec-8] TRACE c.e.M.m.s.i.MovieRequestServiceImpl - Exiting getMyRequestsByStatus()
+2026-08-27 17:00:32.114 [http-nio-8080-exec-2] TRACE c.e.M.m.s.i.MovieRequestServiceImpl - Entering getMyRequestsByStatus(). Status: APPROVED
+2026-08-27 17:00:32.114 [http-nio-8080-exec-2] TRACE c.e.M.m.s.i.MovieRequestServiceImpl - Getting currently authenticated user
+2026-08-27 17:00:32.114 [http-nio-8080-exec-2] DEBUG c.e.M.m.s.i.MovieRequestServiceImpl - Authenticated user email: anishaworkprofile@example.com
+2026-08-27 17:00:32.127 [http-nio-8080-exec-2] DEBUG c.e.M.m.s.i.MovieRequestServiceImpl - Found 0 movie requests for manager ID: 5 with status: APPROVED
+2026-08-27 17:00:32.128 [http-nio-8080-exec-2] TRACE c.e.M.m.s.i.MovieRequestServiceImpl - Exiting getMyRequestsByStatus()
+2026-08-27 17:04:02.795 [http-nio-8080-exec-6] DEBUG c.e.M.m.s.i.MovieRequestServiceImpl - Searching for movie request with ID: 1
+2026-08-27 17:04:02.811 [http-nio-8080-exec-6] DEBUG c.e.M.m.s.i.MovieRequestServiceImpl - Movie request found. Request ID: 1, status: PENDING
+2026-08-27 17:06:04.338 [http-nio-8080-exec-10] TRACE c.e.M.m.s.i.MovieRequestServiceImpl - Getting currently authenticated user
+2026-08-27 17:06:04.338 [http-nio-8080-exec-10] DEBUG c.e.M.m.s.i.MovieRequestServiceImpl - Authenticated user email: anishaworkprofile@example.com
+2026-08-27 17:06:04.344 [http-nio-8080-exec-10] DEBUG c.e.M.m.s.i.MovieRequestServiceImpl - Create movie request received: CreateMovieRR[title=Leo, description=A peaceful cafe owner is forced to confront a violent past when dangerous people recognize him., language=Tamil, genre=Action, durationMinutes=164, certification=U/A, releaseDate=2023-10-19T00:00, posterUrl=https://example.com/posters/leo.jpg, trailerUrl=https://www.youtube.com/watch?v=Po3jStA673E]
+2026-08-27 17:06:04.344 [http-nio-8080-exec-10] DEBUG c.e.M.m.s.i.MovieRequestServiceImpl - Manager 5 is assigned to theatre 1

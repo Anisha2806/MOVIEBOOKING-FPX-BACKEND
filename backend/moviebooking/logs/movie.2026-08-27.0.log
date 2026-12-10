@@ -1,0 +1,7 @@
+2026-08-27 16:23:42.805 [http-nio-8080-exec-3] WARN  c.e.M.m.s.impl.MovieServiceImpl - Movie not found with ID: 1
+2026-08-27 16:24:20.795 [http-nio-8080-exec-8] INFO  c.e.M.m.s.impl.MovieServiceImpl - Movie created successfully. Movie ID: 1, title: Interstellar
+2026-08-27 16:25:32.274 [http-nio-8080-exec-6] INFO  c.e.M.m.s.impl.MovieServiceImpl - Movie status updated. Movie ID: 1, old status: ACTIVE, new status: INACTIVE
+2026-08-27 16:26:04.047 [http-nio-8080-exec-1] INFO  c.e.M.m.s.impl.MovieServiceImpl - Movie status updated. Movie ID: 1, old status: ACTIVE, new status: ACTIVE
+2026-08-27 16:57:50.076 [http-nio-8080-exec-4] INFO  c.e.M.m.s.i.MovieRequestServiceImpl - Movie request created successfully. Request ID: 1, manager ID: 5, title: Vikram
+2026-08-27 17:00:32.128 [http-nio-8080-exec-2] WARN  c.e.M.m.s.i.MovieRequestServiceImpl - No movie requests found for manager ID: 5, status: APPROVED
+2026-08-27 17:06:04.377 [http-nio-8080-exec-10] INFO  c.e.M.m.s.i.MovieRequestServiceImpl - Movie request created successfully. Request ID: 2, manager ID: 5, title: Leo

@@ -1,0 +1,31 @@
+2026-08-27 16:26:25.914 [http-nio-8080-exec-4] WARN  c.e.M.t.service.TheaterServiceImpl - No theaters found in the database
+2026-08-27 16:27:29.568 [http-nio-8080-exec-2] WARN  c.e.M.t.service.TheaterServiceImpl - Manager validation failed. Manager not found. Manager ID: 5
+2026-08-27 16:41:00.359 [http-nio-8080-exec-5] WARN  c.e.M.t.service.TheaterServiceImpl - No theaters found in the database
+2026-08-27 16:41:28.807 [http-nio-8080-exec-7] WARN  c.e.M.t.service.TheaterServiceImpl - Manager validation failed. User ID: 1, Actual role: ADMIN
+2026-08-27 16:45:37.557 [http-nio-8080-exec-4] INFO  c.e.M.t.service.TheaterServiceImpl - Theater created successfully. Theater ID: 1, Name: PVR Cinemas - Express Avenue
+2026-08-27 17:11:45.181 [http-nio-8080-exec-7] INFO  c.e.M.t.service.TheaterServiceImpl - Suspending theater. Theater ID: 1
+2026-08-27 17:11:45.184 [http-nio-8080-exec-7] INFO  c.e.M.t.service.TheaterServiceImpl - Theater suspended successfully. Theater ID: 1, Old status: ACTIVE, New status: SUSPENDED
+2026-08-27 17:11:57.305 [http-nio-8080-exec-4] INFO  c.e.M.t.service.TheaterServiceImpl - Deactivating theater. Theater ID: 1
+2026-08-27 17:11:57.310 [http-nio-8080-exec-4] INFO  c.e.M.t.service.TheaterServiceImpl - Theater deactivated successfully. Theater ID: 1, Old status: ACTIVE, New status: INACTIVE
+2026-08-27 17:12:17.764 [http-nio-8080-exec-10] INFO  c.e.M.t.service.TheaterServiceImpl - Deactivating theater. Theater ID: 1
+2026-08-27 17:12:17.774 [http-nio-8080-exec-10] INFO  c.e.M.t.service.TheaterServiceImpl - Theater deactivated successfully. Theater ID: 1, Old status: ACTIVE, New status: INACTIVE
+2026-08-27 17:13:12.710 [http-nio-8080-exec-8] INFO  c.e.M.t.service.TheaterServiceImpl - Deactivating theater. Theater ID: 1
+2026-08-27 17:13:12.715 [http-nio-8080-exec-8] INFO  c.e.M.t.service.TheaterServiceImpl - Theater deactivated successfully. Theater ID: 1, Old status: ACTIVE, New status: INACTIVE
+2026-08-27 17:14:59.242 [http-nio-8080-exec-5] WARN  c.e.M.t.service.TheaterServiceImpl - Theater activation skipped. Theater ID: 1 is already ACTIVE
+2026-08-27 17:15:47.406 [http-nio-8080-exec-3] INFO  c.e.M.t.service.TheaterServiceImpl - Deactivating theater. Theater ID: 1
+2026-08-27 17:15:47.414 [http-nio-8080-exec-3] INFO  c.e.M.t.service.TheaterServiceImpl - Theater deactivated successfully. Theater ID: 1, Old status: ACTIVE, New status: INACTIVE
+2026-08-27 17:19:18.425 [http-nio-8080-exec-4] INFO  c.e.M.t.service.TheaterServiceImpl - Deactivating theater. Theater ID: 1
+2026-08-27 17:19:18.455 [http-nio-8080-exec-4] INFO  c.e.M.t.service.TheaterServiceImpl - Theater deactivated successfully. Theater ID: 1, Old status: ACTIVE, New status: INACTIVE
+2026-08-27 17:23:48.112 [http-nio-8080-exec-2] WARN  c.e.M.t.service.TheaterServiceImpl - No active theaters found
+2026-08-27 17:23:58.278 [http-nio-8080-exec-1] INFO  c.e.M.t.service.TheaterServiceImpl - Theater activated successfully. Theater ID: 1, Old status: INACTIVE, New status: ACTIVE
+2026-08-27 17:24:09.634 [http-nio-8080-exec-8] WARN  c.e.M.t.service.TheaterServiceImpl - Theater not found. Theater ID: 2
+2026-08-27 17:24:13.614 [http-nio-8080-exec-9] WARN  c.e.M.t.service.TheaterServiceImpl - Theater activation skipped. Theater ID: 1 is already ACTIVE
+2026-08-27 17:24:21.675 [http-nio-8080-exec-10] INFO  c.e.M.t.service.TheaterServiceImpl - Suspending theater. Theater ID: 1
+2026-08-27 17:24:21.684 [http-nio-8080-exec-10] INFO  c.e.M.t.service.TheaterServiceImpl - Theater suspended successfully. Theater ID: 1, Old status: ACTIVE, New status: SUSPENDED
+2026-08-27 17:30:22.131 [http-nio-8080-exec-7] INFO  c.e.M.t.service.TheaterServiceImpl - Deactivating theater. Theater ID: 1
+2026-08-27 17:30:22.152 [http-nio-8080-exec-7] INFO  c.e.M.t.service.TheaterServiceImpl - Theater deactivated successfully. Theater ID: 1, Old status: ACTIVE, New status: INACTIVE
+2026-08-27 17:30:56.424 [http-nio-8080-exec-9] WARN  c.e.M.t.service.TheaterServiceImpl - No active theaters found
+2026-08-27 17:31:21.962 [http-nio-8080-exec-10] INFO  c.e.M.t.service.TheaterServiceImpl - Suspending theater. Theater ID: 1
+2026-08-27 17:31:21.964 [http-nio-8080-exec-10] INFO  c.e.M.t.service.TheaterServiceImpl - Theater suspended successfully. Theater ID: 1, Old status: INACTIVE, New status: SUSPENDED
+2026-08-27 17:31:43.945 [http-nio-8080-exec-3] INFO  c.e.M.t.service.TheaterServiceImpl - Theater activated successfully. Theater ID: 1, Old status: SUSPENDED, New status: ACTIVE
+2026-08-27 17:32:47.604 [http-nio-8080-exec-4] INFO  c.e.M.t.service.TheaterServiceImpl - Cancellation policy updated successfully. Theater ID: 1

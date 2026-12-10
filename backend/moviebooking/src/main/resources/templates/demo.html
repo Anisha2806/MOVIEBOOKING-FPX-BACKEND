@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mobi FPX Test</title>
+</head>
+<body>
+
+<h2>Redirecting to Mobi FPX...</h2>
+
+<form id="mobiForm"
+      method="POST"
+      action="https://m-uat.gomobi.io/payment/DirectToFPX.aspx">
+
+    <input type="hidden" name="amount" value="150.00">
+
+    <input type="hidden"
+           name="sellerOrderNo"
+           value="MOVIE-fe13d06c-6568-41ef-a38e-06061e251977">
+
+    <input type="hidden"
+           name="bankType"
+           value="TEST0021">
+
+    <input type="hidden"
+           name="mid"
+           value="FPX000000054555">
+
+    <input type="hidden"
+           name="buyerName"
+           value="System Administrator">
+
+    <input type="hidden"
+           name="tid"
+           value="27965678">
+
+    <input type="hidden"
+           name="merchantName"
+           value="MOBI DEMO">
+
+    <input type="hidden"
+           name="bank"
+           value="TEST0021">
+
+    <input type="hidden"
+           name="service"
+           value="FULL_LIST">
+
+    <input type="hidden"
+           name="email"
+           value="admin@gmail.com">
+
+    <input type="hidden"
+           name="subMID"
+           value="201100000012450">
+
+    <input type="hidden"
+           name="checkSum"
+           value="v4oC3G2opQa5O6X9ZkA4BwVV9coct/AASkIcBGMHRP+IGHzCqlQoNlCmEgDNcE5KQF5G4xzNtB7BRkyvBhYL4VBBswGZI6J+R/lSR1h6zV7sSK0gcc3781zqZPvfWGyD">
+</form>
+
+<script>
+    document.getElementById("mobiForm").submit();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+spring:
+  application:
+    name: MovieBooking
+
+  profiles:
+    active: dev
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+      jdbc:
+        time_zone: Asia/Kolkata
+
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/moviebooking
+    username: root
+    password: anisha@3105
+
+  mail:
+    host: smtp.gmail.com
+    port: ${MAIL_PORT}
+    username: ${MAIL_USERNAME}
+    password: ${MAIL_PASSWORD}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+server:
+  port: 8081
+
+# ==========================================================
+# JWT
+# ==========================================================
+jwt:
+  secret: ${JWT_SECRET}
+  expiration: 3600000
+
+# ==========================================================
+# EMAIL
+# ==========================================================
+app:
+  mail:
+    from: ${MAIL_FROM:${MAIL_USERNAME}}
+
+
+  #FPX INTERGRATION
+
+mobi:
+  fpx:
+    base-url: https://m-uat.gomobi.io
+    deposit-url: https://m-uat.gomobi.io/payment/DirectToFPX.aspx
+    redirect-url: http://localhost:8081/api/payments/mobi/redirect
+    param1: ${MOBI_PARAM1:}
+    param2: ${MOBI_PARAM2:}
+
+    mid: ${MOBI_MID:}
+    tid: ${MOBI_TID:}
+    subMID: ${MOBI_SUB_MID:}
+    merchant-name: ${MOBI_MERCHANT_NAME:}
+    email: ${MOBI_EMAIL:}
+#    redirect-url: ${MOBI_REDIRECT_URL:}
+    moto-api-key: ${MOBI_MOTO_API_KEY:}
+    login-id: ${MOBI_LOGIN_ID:}

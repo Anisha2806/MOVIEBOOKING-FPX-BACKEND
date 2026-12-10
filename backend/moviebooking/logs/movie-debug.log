@@ -1,0 +1,4 @@
+2026-08-28 11:10:44.996 [http-nio-8080-exec-7] DEBUG c.e.M.m.s.i.MovieRequestServiceImpl - Found 0 movie requests
+2026-08-28 11:10:45.025 [http-nio-8080-exec-7] TRACE c.e.M.m.s.i.MovieRequestServiceImpl - Exiting getAllRequests()
+2026-08-28 17:26:14.567 [http-nio-8080-exec-2] DEBUG c.e.M.m.s.i.MovieRequestServiceImpl - Found 0 movie requests
+2026-08-28 17:26:14.569 [http-nio-8080-exec-2] TRACE c.e.M.m.s.i.MovieRequestServiceImpl - Exiting getAllRequests()

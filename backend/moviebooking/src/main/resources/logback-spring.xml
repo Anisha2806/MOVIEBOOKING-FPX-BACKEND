@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<configuration>
+
+    <!-- ========================================================= -->
+    <!-- CONSOLE LOGS                                               -->
+    <!-- ========================================================= -->
+
+    <appender name="CONSOLE"
+              class="ch.qos.logback.core.ConsoleAppender">
+
+        <encoder>
+            <pattern>
+                %d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n
+            </pattern>
+        </encoder>
+
+    </appender>
+
+
+    <!-- ========================================================= -->
+    <!-- Movie logs                                                 -->
+    <!-- ========================================================= -->
+
+    <appender name="MOVIE_FILE"
+              class="ch.qos.logback.core.rolling.RollingFileAppender">
+
+        <file>logs/movie.log</file>
+
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+
+            <fileNamePattern>
+                logs/movie.%d{yyyy-MM-dd}.%i.log
+            </fileNamePattern>
+
+            <maxFileSize>10MB</maxFileSize>
+            <maxHistory>30</maxHistory>
+            <totalSizeCap>1GB</totalSizeCap>
+
+        </rollingPolicy>
+
+        <encoder>
+            <pattern>
+                %d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n
+            </pattern>
+        </encoder>
+
+        <filter class="ch.qos.logback.classic.filter.ThresholdFilter">
+            <level>INFO</level>
+        </filter>
+
+    </appender>
+
+
+    <appender name="MOVIE_DEBUG_FILE"
+              class="ch.qos.logback.core.rolling.RollingFileAppender">
+
+        <file>logs/movie-debug.log</file>
+
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+
+            <fileNamePattern>
+                logs/movie-debug.%d{yyyy-MM-dd}.%i.log
+            </fileNamePattern>
+
+            <maxFileSize>10MB</maxFileSize>
+            <maxHistory>7</maxHistory>
+            <totalSizeCap>500MB</totalSizeCap>
+
+        </rollingPolicy>
+
+        <encoder>
+            <pattern>
+                %d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n
+            </pattern>
+        </encoder>
+
+        <filter class="ch.qos.logback.classic.filter.LevelFilter">
+
+            <level>DEBUG</level>
+
+            <onMatch>ACCEPT</onMatch>
+            <onMismatch>NEUTRAL</onMismatch>
+
+        </filter>
+
+        <filter class="ch.qos.logback.classic.filter.LevelFilter">
+
+            <level>TRACE</level>
+
+            <onMatch>ACCEPT</onMatch>
+            <onMismatch>DENY</onMismatch>
+
+        </filter>
+
+    </appender>
+
+
+    <!--
+    additivity=false means Don't pass these Movie logs to the parent/root logger.
+    -->
+
+    <!--
+    level="INFO" means the logger accepts INFO, WARN and ERROR.
+    DEBUG and TRACE are ignored by the logger.
+    -->
+
+    <!--
+    level="TRACE" means the logger accepts all levels:
+    TRACE, DEBUG, INFO, WARN and ERROR.
+    The appenders then decide which file receives each level.
+    -->
+
+    <logger name="com.example.MovieBooking.movie"
+            level="TRACE"
+            additivity="false">
+
+        <appender-ref ref="MOVIE_FILE"/>
+        <appender-ref ref="MOVIE_DEBUG_FILE"/>
+
+    </logger>
+
+
+    <!-- ========================================================= -->
+    <!-- User logs                                                  -->
+    <!-- ========================================================= -->
+
+    <appender name="USER_FILE"
+              class="ch.qos.logback.core.rolling.RollingFileAppender">
+
+        <file>logs/user.log</file>
+
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+
+            <fileNamePattern>
+                logs/user.%d{yyyy-MM-dd}.%i.log
+            </fileNamePattern>
+
+            <maxFileSize>10MB</maxFileSize>
+            <maxHistory>30</maxHistory>
+            <totalSizeCap>1GB</totalSizeCap>
+
+        </rollingPolicy>
+
+        <encoder>
+            <pattern>
+                %d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n
+            </pattern>
+        </encoder>
+
+        <filter class="ch.qos.logback.classic.filter.ThresholdFilter">
+            <level>INFO</level>
+        </filter>
+
+    </appender>
+
+
+    <appender name="USER_DEBUG_FILE"
+              class="ch.qos.logback.core.rolling.RollingFileAppender">
+
+        <file>logs/user-debug.log</file>
+
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+
+            <fileNamePattern>
+                logs/user-debug.%d{yyyy-MM-dd}.%i.log
+            </fileNamePattern>
+
+            <maxFileSize>10MB</maxFileSize>
+            <maxHistory>7</maxHistory>
+            <totalSizeCap>500MB</totalSizeCap>
+
+        </rollingPolicy>
+
+        <encoder>
+            <pattern>
+                %d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n
+            </pattern>
+        </encoder>
+
+        <filter class="ch.qos.logback.classic.filter.LevelFilter">
+
+            <level>DEBUG</level>
+
+            <onMatch>ACCEPT</onMatch>
+            <onMismatch>NEUTRAL</onMismatch>
+
+        </filter>
+
+        <filter class="ch.qos.logback.classic.filter.LevelFilter">
+
+            <level>TRACE</level>
+
+            <onMatch>ACCEPT</onMatch>
+            <onMismatch>DENY</onMismatch>
+
+        </filter>
+
+    </appender>
+
+
+    <logger name="com.example.MovieBooking.user"
+            level="TRACE"
+            additivity="false">
+
+        <appender-ref ref="USER_FILE"/>
+        <appender-ref ref="USER_DEBUG_FILE"/>
+
+    </logger>
+
+
+    <!-- ========================================================= -->
+    <!-- THEATER logs                                               -->
+    <!-- ========================================================= -->
+
+    <appender name="THEATER_FILE"
+              class="ch.qos.logback.core.rolling.RollingFileAppender">
+
+        <file>logs/THEATER.log</file>
+
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+
+            <fileNamePattern>
+                logs/THEATER.%d{yyyy-MM-dd}.%i.log
+            </fileNamePattern>
+
+            <maxFileSize>10MB</maxFileSize>
+            <maxHistory>30</maxHistory>
+            <totalSizeCap>1GB</totalSizeCap>
+
+        </rollingPolicy>
+
+        <encoder>
+            <pattern>
+                %d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n
+            </pattern>
+        </encoder>
+
+        <filter class="ch.qos.logback.classic.filter.ThresholdFilter">
+            <level>INFO</level>
+        </filter>
+
+    </appender>
+
+
+    <appender name="THEATER_DEBUG_FILE"
+              class="ch.qos.logback.core.rolling.RollingFileAppender">
+
+        <file>logs/THEATER-debug.log</file>
+
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+
+            <fileNamePattern>
+                logs/THEATER-debug.%d{yyyy-MM-dd}.%i.log
+            </fileNamePattern>
+
+            <maxFileSize>10MB</maxFileSize>
+            <maxHistory>7</maxHistory>
+            <totalSizeCap>500MB</totalSizeCap>
+
+        </rollingPolicy>
+
+        <encoder>
+            <pattern>
+                %d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n
+            </pattern>
+        </encoder>
+
+        <filter class="ch.qos.logback.classic.filter.LevelFilter">
+
+            <level>DEBUG</level>
+
+            <onMatch>ACCEPT</onMatch>
+            <onMismatch>NEUTRAL</onMismatch>
+
+        </filter>
+
+        <filter class="ch.qos.logback.classic.filter.LevelFilter">
+
+            <level>TRACE</level>
+
+            <onMatch>ACCEPT</onMatch>
+            <onMismatch>DENY</onMismatch>
+
+        </filter>
+
+    </appender>
+
+
+    <logger name="com.example.MovieBooking.theater"
+            level="TRACE"
+            additivity="false">
+
+        <appender-ref ref="THEATER_FILE"/>
+        <appender-ref ref="THEATER_DEBUG_FILE"/>
+
+    </logger>
+
+
+    <!-- ========================================================= -->
+    <!-- ROOT LOGGER                                                -->
+    <!-- ========================================================= -->
+
+    <root level="INFO">
+
+        <appender-ref ref="CONSOLE"/>
+
+    </root>
+
+</configuration>

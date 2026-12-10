@@ -1,0 +1,14 @@
+2026-08-28 10:47:25.887 [http-nio-8080-exec-1] INFO  c.e.M.t.service.TheaterServiceImpl - Theater and manager created successfully. Theater ID: 2, Manager ID: 3
+2026-08-28 14:43:24.934 [http-nio-8080-exec-9] WARN  c.e.M.t.service.TheaterServiceImpl - Theater not found. Theater ID: 1
+2026-08-28 14:56:24.713 [http-nio-8080-exec-6] WARN  c.e.M.t.service.TheaterServiceImpl - Theater not found. Theater ID: 21
+2026-08-28 15:00:48.358 [http-nio-8080-exec-1] INFO  c.e.M.t.service.TheaterServiceImpl - Theater and manager created successfully. Theater ID: 3, Manager ID: 4
+2026-08-28 15:01:10.973 [http-nio-8080-exec-6] INFO  c.e.M.t.service.TheaterServiceImpl - Theater and manager created successfully. Theater ID: 4, Manager ID: 5
+2026-08-28 15:03:00.565 [http-nio-8080-exec-2] WARN  c.e.M.t.service.TheaterServiceImpl - Theater not found. Theater ID: 21
+2026-08-28 16:41:22.349 [http-nio-8080-exec-1] WARN  c.e.M.t.service.TheaterServiceImpl - Theater activation skipped. Theater ID: 2 is already ACTIVE
+2026-08-28 16:41:40.182 [http-nio-8080-exec-8] INFO  c.e.M.t.service.TheaterServiceImpl - Deactivating theater. Theater ID: 2
+2026-08-28 16:41:40.189 [http-nio-8080-exec-8] INFO  c.e.M.t.service.TheaterServiceImpl - Theater deactivated successfully. Theater ID: 2, Old status: ACTIVE, New status: INACTIVE
+2026-08-28 16:46:57.529 [http-nio-8080-exec-4] INFO  c.e.M.t.service.TheaterServiceImpl - Deactivating theater. Theater ID: 2
+2026-08-28 16:46:57.649 [http-nio-8080-exec-4] WARN  c.e.M.t.service.TheaterServiceImpl - Theater deactivation skipped. Theater ID: 2 is already INACTIVE
+2026-08-28 16:47:14.641 [http-nio-8080-exec-6] INFO  c.e.M.t.service.TheaterServiceImpl - Deactivating theater. Theater ID: 3
+2026-08-28 16:47:14.660 [http-nio-8080-exec-6] INFO  c.e.M.t.service.TheaterServiceImpl - Theater deactivated successfully. Theater ID: 3, Old status: ACTIVE, New status: INACTIVE
+2026-09-06 13:17:01.416 [http-nio-8081-exec-10] INFO  c.e.M.t.service.TheaterServiceImpl - Theater and manager created successfully. Theater ID: 1, Manager ID: 1

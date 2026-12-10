@@ -1,0 +1,59 @@
+2026-08-27 16:27:29.556 [http-nio-8080-exec-2] TRACE c.e.M.t.service.TheaterServiceImpl - Entering getValidManager(). Manager ID: 5
+2026-08-27 16:27:29.556 [http-nio-8080-exec-2] DEBUG c.e.M.t.service.TheaterServiceImpl - Validating manager. Manager ID: 5
+2026-08-27 16:41:12.420 [http-nio-8080-exec-6] TRACE c.e.M.t.service.TheaterServiceImpl - Entering getValidManager(). Manager ID: 5
+2026-08-27 16:41:12.424 [http-nio-8080-exec-6] DEBUG c.e.M.t.service.TheaterServiceImpl - Validating manager. Manager ID: 5
+2026-08-27 16:41:12.485 [http-nio-8080-exec-6] DEBUG c.e.M.t.service.TheaterServiceImpl - Manager validation successful. Manager ID: 5
+2026-08-27 16:41:12.517 [http-nio-8080-exec-6] TRACE c.e.M.t.service.TheaterServiceImpl - Exiting getValidManager(). Manager ID: 5
+2026-08-27 16:41:28.794 [http-nio-8080-exec-7] TRACE c.e.M.t.service.TheaterServiceImpl - Entering getValidManager(). Manager ID: 1
+2026-08-27 16:41:28.794 [http-nio-8080-exec-7] DEBUG c.e.M.t.service.TheaterServiceImpl - Validating manager. Manager ID: 1
+2026-08-27 16:41:40.727 [http-nio-8080-exec-8] TRACE c.e.M.t.service.TheaterServiceImpl - Entering getValidManager(). Manager ID: 5
+2026-08-27 16:41:40.727 [http-nio-8080-exec-8] DEBUG c.e.M.t.service.TheaterServiceImpl - Validating manager. Manager ID: 5
+2026-08-27 16:41:40.744 [http-nio-8080-exec-8] DEBUG c.e.M.t.service.TheaterServiceImpl - Manager validation successful. Manager ID: 5
+2026-08-27 16:41:40.744 [http-nio-8080-exec-8] TRACE c.e.M.t.service.TheaterServiceImpl - Exiting getValidManager(). Manager ID: 5
+2026-08-27 16:45:37.335 [http-nio-8080-exec-4] TRACE c.e.M.t.service.TheaterServiceImpl - Entering getValidManager(). Manager ID: 5
+2026-08-27 16:45:37.341 [http-nio-8080-exec-4] DEBUG c.e.M.t.service.TheaterServiceImpl - Validating manager. Manager ID: 5
+2026-08-27 16:45:37.425 [http-nio-8080-exec-4] DEBUG c.e.M.t.service.TheaterServiceImpl - Manager validation successful. Manager ID: 5
+2026-08-27 16:45:37.425 [http-nio-8080-exec-4] TRACE c.e.M.t.service.TheaterServiceImpl - Exiting getValidManager(). Manager ID: 5
+2026-08-27 17:02:07.776 [http-nio-8080-exec-7] DEBUG c.e.M.t.service.TheaterServiceImpl - Searching for theater. Theater ID: 1
+2026-08-27 17:09:58.927 [http-nio-8080-exec-5] DEBUG c.e.M.t.service.TheaterServiceImpl - Searching for theater. Theater ID: 1
+2026-08-27 17:11:45.181 [http-nio-8080-exec-7] TRACE c.e.M.t.service.TheaterServiceImpl - Entering suspendTheater(). Theater ID: 1
+2026-08-27 17:11:45.181 [http-nio-8080-exec-7] DEBUG c.e.M.t.service.TheaterServiceImpl - Searching for theater. Theater ID: 1
+2026-08-27 17:11:45.184 [http-nio-8080-exec-7] TRACE c.e.M.t.service.TheaterServiceImpl - Exiting suspendTheater(). Theater ID: 1
+2026-08-27 17:11:57.302 [http-nio-8080-exec-4] TRACE c.e.M.t.service.TheaterServiceImpl - Entering deactivateTheater(). Theater ID: 1
+2026-08-27 17:11:57.305 [http-nio-8080-exec-4] DEBUG c.e.M.t.service.TheaterServiceImpl - Searching for theater. Theater ID: 1
+2026-08-27 17:11:57.310 [http-nio-8080-exec-4] TRACE c.e.M.t.service.TheaterServiceImpl - Exiting deactivateTheater(). Theater ID: 1
+2026-08-27 17:12:17.764 [http-nio-8080-exec-10] TRACE c.e.M.t.service.TheaterServiceImpl - Entering deactivateTheater(). Theater ID: 1
+2026-08-27 17:12:17.764 [http-nio-8080-exec-10] DEBUG c.e.M.t.service.TheaterServiceImpl - Searching for theater. Theater ID: 1
+2026-08-27 17:12:17.774 [http-nio-8080-exec-10] TRACE c.e.M.t.service.TheaterServiceImpl - Exiting deactivateTheater(). Theater ID: 1
+2026-08-27 17:13:12.710 [http-nio-8080-exec-8] TRACE c.e.M.t.service.TheaterServiceImpl - Entering deactivateTheater(). Theater ID: 1
+2026-08-27 17:13:12.710 [http-nio-8080-exec-8] DEBUG c.e.M.t.service.TheaterServiceImpl - Searching for theater. Theater ID: 1
+2026-08-27 17:13:12.715 [http-nio-8080-exec-8] TRACE c.e.M.t.service.TheaterServiceImpl - Exiting deactivateTheater(). Theater ID: 1
+2026-08-27 17:14:59.229 [http-nio-8080-exec-5] DEBUG c.e.M.t.service.TheaterServiceImpl - Searching for theater. Theater ID: 1
+2026-08-27 17:15:47.406 [http-nio-8080-exec-3] TRACE c.e.M.t.service.TheaterServiceImpl - Entering deactivateTheater(). Theater ID: 1
+2026-08-27 17:15:47.406 [http-nio-8080-exec-3] DEBUG c.e.M.t.service.TheaterServiceImpl - Searching for theater. Theater ID: 1
+2026-08-27 17:15:47.414 [http-nio-8080-exec-3] TRACE c.e.M.t.service.TheaterServiceImpl - Exiting deactivateTheater(). Theater ID: 1
+2026-08-27 17:19:18.418 [http-nio-8080-exec-4] TRACE c.e.M.t.service.TheaterServiceImpl - Entering deactivateTheater(). Theater ID: 1
+2026-08-27 17:19:18.425 [http-nio-8080-exec-4] DEBUG c.e.M.t.service.TheaterServiceImpl - Searching for theater. Theater ID: 1
+2026-08-27 17:19:18.455 [http-nio-8080-exec-4] TRACE c.e.M.t.service.TheaterServiceImpl - Exiting deactivateTheater(). Theater ID: 1
+2026-08-27 17:23:58.245 [http-nio-8080-exec-1] DEBUG c.e.M.t.service.TheaterServiceImpl - Searching for theater. Theater ID: 1
+2026-08-27 17:24:02.511 [http-nio-8080-exec-4] DEBUG c.e.M.t.service.TheaterServiceImpl - Found 1 active theaters
+2026-08-27 17:24:09.634 [http-nio-8080-exec-8] DEBUG c.e.M.t.service.TheaterServiceImpl - Searching for theater. Theater ID: 2
+2026-08-27 17:24:13.611 [http-nio-8080-exec-9] DEBUG c.e.M.t.service.TheaterServiceImpl - Searching for theater. Theater ID: 1
+2026-08-27 17:24:21.675 [http-nio-8080-exec-10] TRACE c.e.M.t.service.TheaterServiceImpl - Entering suspendTheater(). Theater ID: 1
+2026-08-27 17:24:21.675 [http-nio-8080-exec-10] DEBUG c.e.M.t.service.TheaterServiceImpl - Searching for theater. Theater ID: 1
+2026-08-27 17:24:21.684 [http-nio-8080-exec-10] TRACE c.e.M.t.service.TheaterServiceImpl - Exiting suspendTheater(). Theater ID: 1
+2026-08-27 17:24:31.804 [http-nio-8080-exec-2] DEBUG c.e.M.t.service.TheaterServiceImpl - Found 1 active theaters
+2026-08-27 17:28:33.115 [http-nio-8080-exec-1] DEBUG c.e.M.t.service.TheaterServiceImpl - Found 1 active theaters
+2026-08-27 17:30:22.131 [http-nio-8080-exec-7] TRACE c.e.M.t.service.TheaterServiceImpl - Entering deactivateTheater(). Theater ID: 1
+2026-08-27 17:30:22.131 [http-nio-8080-exec-7] DEBUG c.e.M.t.service.TheaterServiceImpl - Searching for theater. Theater ID: 1
+2026-08-27 17:30:22.152 [http-nio-8080-exec-7] TRACE c.e.M.t.service.TheaterServiceImpl - Exiting deactivateTheater(). Theater ID: 1
+2026-08-27 17:30:41.096 [http-nio-8080-exec-5] DEBUG c.e.M.t.service.TheaterServiceImpl - Found 1 theaters in city: chennai
+2026-08-27 17:31:21.962 [http-nio-8080-exec-10] TRACE c.e.M.t.service.TheaterServiceImpl - Entering suspendTheater(). Theater ID: 1
+2026-08-27 17:31:21.962 [http-nio-8080-exec-10] DEBUG c.e.M.t.service.TheaterServiceImpl - Searching for theater. Theater ID: 1
+2026-08-27 17:31:21.964 [http-nio-8080-exec-10] TRACE c.e.M.t.service.TheaterServiceImpl - Exiting suspendTheater(). Theater ID: 1
+2026-08-27 17:31:43.942 [http-nio-8080-exec-3] DEBUG c.e.M.t.service.TheaterServiceImpl - Searching for theater. Theater ID: 1
+2026-08-27 17:32:47.598 [http-nio-8080-exec-4] DEBUG c.e.M.t.service.TheaterServiceImpl - Searching for theater. Theater ID: 1
+2026-08-27 17:32:47.604 [http-nio-8080-exec-4] DEBUG c.e.M.t.service.TheaterServiceImpl - Current cancellation policy. Theater ID: 1, Allowed: true, Deadline: 30, Refund: 100.00%
+2026-08-27 17:37:17.154 [http-nio-8080-exec-7] DEBUG c.e.M.t.service.TheaterServiceImpl - Searching for theater. Theater ID: 1
+2026-08-27 17:37:17.171 [http-nio-8080-exec-7] DEBUG c.e.M.t.service.TheaterServiceImpl - Updated theater. ID: 1, Name: INOX - Marina Mall, City: Chennai
+2026-08-27 17:37:43.884 [http-nio-8080-exec-5] DEBUG c.e.M.t.service.TheaterServiceImpl - Searching for theater. Theater ID: 1
